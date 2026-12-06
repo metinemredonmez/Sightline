@@ -1,0 +1,12 @@
+{
+  "name": "@sightline/ai",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Python FastAPI servisi; pnpm yalnız çalıştırma kısayolu için",
+  "scripts": {
+    "dev": "uv run uvicorn app.main:create_app --factory --host 127.0.0.1 --port 8000 --reload",
+    "start": "uv run uvicorn app.main:create_app --factory --host 127.0.0.1 --port 8000",
+    "test": "uv run pytest -q",
+    "typecheck": "uv run python -m compileall -q app"
+  }
+}
