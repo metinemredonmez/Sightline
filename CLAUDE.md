@@ -4,7 +4,7 @@ Kurum geneli talep, onay ve iş emri platformu. Kurulum ve demo akışı [README
 [docs/urun.md](docs/urun.md), mimari [docs/mimari.md](docs/mimari.md), güvenlik eşlemesi ve açık maddeler
 [docs/guvenlik.md](docs/guvenlik.md) içindedir.
 
-- Node 22 gerekir (`.nvmrc`); testler Node 20'de çalışmaz.
+- Node 22 kullanılır (`.nvmrc`, `package.json` engines); işe başlamadan `node -v` ile doğrula.
 - Depo herkese açıktır: gerçek kurum, kişi ve müşteri bilgisi yazılmaz; örnekler kurgusaldır (`ornek.test`).
 
 ## GITHUB ÇALIŞMA KURALLARI
