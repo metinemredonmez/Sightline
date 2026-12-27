@@ -16,7 +16,15 @@ işleridir: sunucu kurulumu, süreli VPN erişimi, firewall kuralı, risk kabul�
 Gerekenler: Node.js 22 (`.nvmrc`), pnpm 9 (`corepack enable`), Python 3.12+ ve [uv](https://docs.astral.sh/uv/).
 
 ```bash
-nvm use
+gh repo clone metinemredonmez/Sightline sightline
+```
+
+```bash
+cd sightline
+```
+
+```bash
+nvm install
 ```
 
 ```bash
@@ -39,7 +47,8 @@ pnpm dev
 | API (`apps/api`) | http://127.0.0.1:4000 | İlk açılışta gömülü PGlite'a şema ve demo verisi kurulur (`.data/`) |
 | AI servisi (`services/ai`) | http://127.0.0.1:8000 | Varsayılan: kural tabanlı sağlayıcı, hiçbir veri dışarı çıkmaz |
 
-`.env` dosyası gerekmez; her paketin `.env.example` dosyası değişkenleri açıklar. Demo verisini sıfırlamak için
+`.env` dosyası gerekmez; her paketin `.env.example` dosyası değişkenleri açıklar. Yerel veritabanı (`.data/`) depoya
+girmez, ilk açılışta demo verisiyle yeniden kurulur. Demo verisini sıfırlamak için
 `pnpm --filter @sightline/api seed:reset`.
 
 ### Demo akışı (yaklaşık 5 dakika)
@@ -90,6 +99,10 @@ Ayrıntı: [docs/mimari.md](docs/mimari.md).
 
 ```bash
 pnpm test
+```
+
+```bash
+pnpm typecheck && pnpm build
 ```
 
 API testleri P0 güvenlik ve iş kurallarını uçtan uca dener (görev ayrılığı, kurum izolasyonu, dahili not, iş emri
